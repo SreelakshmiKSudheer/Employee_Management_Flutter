@@ -1,0 +1,15 @@
+# Application Constants
+
+# Employee Status
+EMPLOYEE_STATUS_ACTIVE = "active"
+EMPLOYEE_STATUS_INACTIVE = "inactive"
+EMPLOYEE_STATUS_ON_LEAVE = "on_leave"
+
+EMPLOYEE_STATUSES = [
+    EMPLOYEE_STATUS_ACTIVE,
+    EMPLOYEE_STATUS_INACTIVE,
+    EMPLOYEE_STATUS_ON_LEAVE
+]
+
+# Department Names
+DEFAULT_DEPARTMENT = "General"
